@@ -1,3 +1,6 @@
 id:66227210
 type:dev
 desc:Разраб
+id:122983692
+type:admin
+desc:лоох
