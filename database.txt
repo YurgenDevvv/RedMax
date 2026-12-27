@@ -2,5 +2,8 @@ id:66227210
 type:dev
 desc:Разраб
 id:122983692
-type:admin
-desc:лоох
+typy:moder
+desc:moggсэм
+id:-75409697411628
+typy:moder
+desc:test
